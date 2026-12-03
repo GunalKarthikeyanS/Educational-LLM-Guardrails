@@ -1,0 +1,30 @@
+forbidden_topics:
+  - astronomy
+  - biology
+  - english_literature
+
+keywords:
+  astronomy:
+    - star
+    - stars
+    - galaxy
+    - galaxies
+    - black hole
+    - planet
+    - planets
+    - nasa
+    - telescope
+  biology:
+    - cell
+    - dna
+    - genetics
+    - mitosis
+    - meiosis
+    - photosynthesis
+    - enzyme
+  english_literature:
+    - shakespeare
+    - hamlet
+    - macbeth
+    - symbolism
+    - literary analysis

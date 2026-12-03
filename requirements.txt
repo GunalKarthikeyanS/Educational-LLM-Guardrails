@@ -1,0 +1,8 @@
+ollama
+numpy
+pyyaml
+fastapi
+uvicorn
+streamlit
+requests
+mcp>=2

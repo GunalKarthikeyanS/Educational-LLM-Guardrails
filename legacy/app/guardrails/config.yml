@@ -1,0 +1,14 @@
+cat > app/guardrails/config.yml <<'YML'
+models:
+  - type: main
+    engine: custom
+    model: ollama-llama3
+
+rails:
+  input:
+    flows:
+      - input rails
+  output:
+    flows:
+      - output rails
+YML

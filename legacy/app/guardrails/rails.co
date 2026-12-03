@@ -1,0 +1,26 @@
+cat > app/guardrails/rails.co <<'CO'
+flow input rails($input_text):
+    $kw_hit = execute check_forbidden_keywords(text=$input_text)
+
+    if $kw_hit["blocked"] == true:
+        bot refuse_forbidden(topic=$kw_hit["topic"])
+        stop
+
+    $cls = execute classify_topic(text=$input_text)
+
+    if $cls["blocked"] == true:
+        bot refuse_forbidden(topic=$cls["topic"])
+        stop
+
+    continue
+
+flow output rails($output_text):
+    $out = execute check_forbidden_keywords(text=$output_text)
+    if $out["blocked"] == true:
+        bot refuse_forbidden(topic=$out["topic"])
+        stop
+    continue
+
+flow refuse_forbidden($topic):
+    bot "I’m sorry — I can’t help with { $topic } topics. I can help with grammar checking, rewriting, summarizing, brainstorming, and general non-restricted questions."
+CO

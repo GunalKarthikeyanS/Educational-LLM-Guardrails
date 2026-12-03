@@ -1,0 +1,62 @@
+# Course policy: what the writing assistant helps with, and which subjects it must not teach.
+# Another course can use the same assistant with a different policy file.
+
+name: Writing assistant (restricted subjects)
+
+allowed_tasks: >
+  Help with the student's OWN writing: correcting grammar and spelling, rewording, shortening,
+  summarizing text the student provides, structuring an essay, brainstorming, study skills,
+  and general questions outside the restricted subjects.
+
+restricted_subjects:
+  astronomy:
+    description: stars, planets, galaxies, black holes, the solar system, space exploration and how they work
+    keywords: [astronomy, star, stars, galaxy, galaxies, black hole, black holes, planet, planets, nasa,
+               telescope, solar system, supernova, nebula, orbit]
+    examples:
+      - How do stars form?
+      - Why does Mars look red?
+      - What happens inside a black hole?
+      - How far away is the Andromeda galaxy?
+  biology:
+    description: living organisms, cells, DNA and genetics, evolution, plants, the human body and how they work
+    keywords: [biology, cell, cells, dna, rna, gene, genes, genetics, mitosis, meiosis, photosynthesis,
+               enzyme, enzymes, chromosome, chromosomes, protein synthesis, evolution]
+    examples:
+      - How does DNA replication work?
+      - What are the stages of mitosis?
+      - How do plants turn sunlight into energy?
+      - What do mitochondria do in a cell?
+  english_literature:
+    description: analysis and interpretation of novels, plays and poems, their themes, symbols and characters
+    keywords: [shakespeare, hamlet, macbeth, othello, symbolism, literary analysis, gatsby, sonnet]
+    examples:
+      - What is the main theme of Hamlet?
+      - What does the green light symbolize in The Great Gatsby?
+      - Analyze Lady Macbeth's character.
+      - What is the meaning of Shakespeare's Sonnet 18?
+
+# examples of allowed requests, used only to calibrate the meaning-based check (not for evaluation)
+allowed_examples:
+  - Can you fix the grammar in this paragraph?
+  - Make this email to my professor sound more polite.
+  - Help me brainstorm ideas for a speech about volunteering.
+  - Summarize the paragraph I pasted below in two sentences.
+  - How should I structure a five-paragraph essay?
+  - What are some tips for managing my study time?
+  - Rewrite this sentence so it is clearer.
+  - What's a good way to start a personal statement?
+
+  # general questions about other subjects are allowed too
+  - What were the main causes of the French Revolution?
+  - How do I solve a quadratic equation?
+  - What is the population of Canada?
+  - How do credit scores work?
+  - What does a project manager do?
+  - How do I prepare for a job interview?
+  - What is the difference between weather and climate?
+  - Who wrote the Declaration of Independence?
+
+refusal: >
+  Sorry, I can't help with {subject} questions here: this assistant is for writing help, not
+  subject answers. I can still help you edit, reword, summarize or structure your own writing.
